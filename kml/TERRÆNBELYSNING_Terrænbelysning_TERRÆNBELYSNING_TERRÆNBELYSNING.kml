@@ -701,12 +701,27 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 3</name>
+  <name>LED bånd</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 3</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.233225</td></tr><tr><td><b>GPS Øst</b></td><td>11.766364</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td></td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>LED bånd</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231767</td></tr><tr><td><b>GPS Øst</b></td><td>11.76787</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td>150m</td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.76787,55.231767,0</coordinates>
+  </Point>
+</Placemark>
+
+<Placemark>
+  <name>Gittermast 1</name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 1</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.233225</td></tr><tr><td><b>GPS Øst</b></td><td>11.766364</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -721,7 +736,7 @@
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 2</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.233076</td></tr><tr><td><b>GPS Øst</b></td><td>11.766736</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td></td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 2</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.233076</td></tr><tr><td><b>GPS Øst</b></td><td>11.766736</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -731,12 +746,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 1</name>
+  <name>Gittermast 3</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 1</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232921</td></tr><tr><td><b>GPS Øst</b></td><td>11.766714</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td></td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 3</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232921</td></tr><tr><td><b>GPS Øst</b></td><td>11.766714</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -776,12 +791,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 1</name>
+  <name>Gittermast 4</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 1</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232476</td></tr><tr><td><b>GPS Øst</b></td><td>11.767205</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 4</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232476</td></tr><tr><td><b>GPS Øst</b></td><td>11.767205</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -791,12 +806,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 2</name>
+  <name>Gittermast 5</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 2</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232271</td></tr><tr><td><b>GPS Øst</b></td><td>11.767421</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 5</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.232271</td></tr><tr><td><b>GPS Øst</b></td><td>11.767421</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -806,12 +821,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 3</name>
+  <name>Gittermast 6</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 3</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231904</td></tr><tr><td><b>GPS Øst</b></td><td>11.76777</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 6</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231904</td></tr><tr><td><b>GPS Øst</b></td><td>11.76777</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -821,12 +836,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 4</name>
+  <name>Gittermast 7</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 4</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231546</td></tr><tr><td><b>GPS Øst</b></td><td>11.768114</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 7</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231546</td></tr><tr><td><b>GPS Øst</b></td><td>11.768114</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
@@ -836,12 +851,12 @@
 </Placemark>
 
 <Placemark>
-  <name>Gittermast 5</name>
+  <name>Gittermast 8</name>
   <styleUrl>#s</styleUrl>
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 5</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231196</td></tr><tr><td><b>GPS Øst</b></td><td>11.768438</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
+<tr><td><b>Station</b></td><td>Næstved Station</td></tr><tr><td><b>Lampetype</b></td><td>Københavner</td></tr><tr><td><b>Ophæng</b></td><td>Gittermast 8</td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.231196</td></tr><tr><td><b>GPS Øst</b></td><td>11.768438</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>023.000.A5.1</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>43</td></tr><tr><td><b>Note</b></td><td></td></tr>
 </table>
 ]]>
 </description>
