@@ -8184,4 +8184,79 @@
     <coordinates>11.341493,55.407504,0</coordinates>
   </Point>
 </Placemark>
+
+<Placemark>
+  <name>Mast </name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Slagelse</td></tr><tr><td><b>Lampetype</b></td><td>Iridium</td></tr><tr><td><b>Ophæng</b></td><td>Mast </td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.407652</td></tr><tr><td><b>GPS Øst</b></td><td>11.348581</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>016.093.A</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>Mon May 04 2026 00:00:00 GMT+0200 (Central European Summer Time)</td></tr><tr><td><b>Note</b></td><td></td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.348581,55.407652,0</coordinates>
+  </Point>
+</Placemark>
+
+<Placemark>
+  <name>Mast </name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Slagelse</td></tr><tr><td><b>Lampetype</b></td><td>Iridium</td></tr><tr><td><b>Ophæng</b></td><td>Mast </td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.407672</td></tr><tr><td><b>GPS Øst</b></td><td>11.348887</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>016.093.A</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>Mon May 04 2026 00:00:00 GMT+0200 (Central European Summer Time)</td></tr><tr><td><b>Note</b></td><td></td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.348887,55.407672,0</coordinates>
+  </Point>
+</Placemark>
+
+<Placemark>
+  <name>Mast </name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Slagelse</td></tr><tr><td><b>Lampetype</b></td><td>Iridium</td></tr><tr><td><b>Ophæng</b></td><td>Mast </td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.407699</td></tr><tr><td><b>GPS Øst</b></td><td>11.349191</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>016.093.A</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>Mon May 04 2026 00:00:00 GMT+0200 (Central European Summer Time)</td></tr><tr><td><b>Note</b></td><td></td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.349191,55.407699,0</coordinates>
+  </Point>
+</Placemark>
+
+<Placemark>
+  <name>Mast </name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Slagelse</td></tr><tr><td><b>Lampetype</b></td><td>Iridium</td></tr><tr><td><b>Ophæng</b></td><td>Mast </td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.407725</td></tr><tr><td><b>GPS Øst</b></td><td>11.349471</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>016.093.A</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>Mon May 04 2026 00:00:00 GMT+0200 (Central European Summer Time)</td></tr><tr><td><b>Note</b></td><td></td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.349471,55.407725,0</coordinates>
+  </Point>
+</Placemark>
+
+<Placemark>
+  <name>Mast </name>
+  <styleUrl>#s</styleUrl>
+  <description>
+<![CDATA[
+<table border="1" style="border-collapse:collapse;width:100%">
+<tr><td><b>Station</b></td><td>Slagelse</td></tr><tr><td><b>Lampetype</b></td><td>Iridium</td></tr><tr><td><b>Ophæng</b></td><td>Mast </td></tr><tr><td><b>Armaturer</b></td><td>1</td></tr><tr><td><b>GPS Nord</b></td><td>55.407758</td></tr><tr><td><b>GPS Øst</b></td><td>11.349789</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td>4</td></tr><tr><td><b>Forsyningstavle</b></td><td>016.093.A</td></tr><tr><td><b>Mastnummer</b></td><td></td></tr><tr><td><b>Spor</b></td><td>Mon May 04 2026 00:00:00 GMT+0200 (Central European Summer Time)</td></tr><tr><td><b>Note</b></td><td></td></tr>
+</table>
+]]>
+</description>
+  <Point>
+    <coordinates>11.349789,55.407758,0</coordinates>
+  </Point>
+</Placemark>
 </Document></kml>
