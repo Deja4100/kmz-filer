@@ -31,12 +31,12 @@
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Roskilde - Gadstrup</td></tr><tr><td><b>Forkortelse</b></td><td>Ro - Gt</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-GT-1_Ovk-Gt-70</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10469756</td></tr><tr><td><b>Tavlenummer</b></td><td>042.034.C</td></tr><tr><td><b>Forsikring (A)</b></td><td>35</td></tr><tr><td><b>Målernummer</b></td><td>21020301</td></tr><tr><td><b>Aftagernummer</b></td><td>74111157215</td></tr><tr><td><b>GPS Nord</b></td><td> 55.608881000</td></tr><tr><td><b>GPS Øst</b></td><td> 12.077886000</td></tr><tr><td><b>Kilometrering</b></td><td>35.200</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
+<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Roskilde - Gadstrup</td></tr><tr><td><b>Forkortelse</b></td><td>Ro - Gt</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-GT-1_Ovk-Gt-70</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10469756</td></tr><tr><td><b>Tavlenummer</b></td><td>042.034.C</td></tr><tr><td><b>Forsikring (A)</b></td><td>35</td></tr><tr><td><b>Målernummer</b></td><td>21020301</td></tr><tr><td><b>Aftagernummer</b></td><td>74111157215</td></tr><tr><td><b>GPS Nord</b></td><td> 55.608969000</td></tr><tr><td><b>GPS Øst</b></td><td> 12.078030000</td></tr><tr><td><b>Kilometrering</b></td><td>35.200</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
 </table>
 ]]>
 </description>
   <Point>
-    <coordinates> 12.077886000, 55.608881000,0</coordinates>
+    <coordinates> 12.078030000, 55.608969000,0</coordinates>
   </Point>
 </Placemark>
 
@@ -151,12 +151,12 @@
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Havdrup - Lille Skensved</td></tr><tr><td><b>Forkortelse</b></td><td>Hd - Lw</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-LW-1_Ovk-Lw-94</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10905275</td></tr><tr><td><b>Tavlenummer</b></td><td>042.044.A</td></tr><tr><td><b>Forsikring (A)</b></td><td>25</td></tr><tr><td><b>Målernummer</b></td><td>531264</td></tr><tr><td><b>Aftagernummer</b></td><td>81101021999</td></tr><tr><td><b>GPS Nord</b></td><td>55.520753000</td></tr><tr><td><b>GPS Øst</b></td><td>12.130789000</td></tr><tr><td><b>Kilometrering</b></td><td>45.546</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
+<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Havdrup - Lille Skensved</td></tr><tr><td><b>Forkortelse</b></td><td>Hd - Lw</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-LW-1_Ovk-Lw-94</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10905275</td></tr><tr><td><b>Tavlenummer</b></td><td>042.044.A</td></tr><tr><td><b>Forsikring (A)</b></td><td>25</td></tr><tr><td><b>Målernummer</b></td><td>531264</td></tr><tr><td><b>Aftagernummer</b></td><td>81101021999</td></tr><tr><td><b>GPS Nord</b></td><td> 55.520796000</td></tr><tr><td><b>GPS Øst</b></td><td> 12.130749000</td></tr><tr><td><b>Kilometrering</b></td><td>45.546</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
 </table>
 ]]>
 </description>
   <Point>
-    <coordinates>12.130789000,55.520753000,0</coordinates>
+    <coordinates> 12.130749000, 55.520796000,0</coordinates>
   </Point>
 </Placemark>
 
@@ -631,12 +631,12 @@
   <description>
 <![CDATA[
 <table border="1" style="border-collapse:collapse;width:100%">
-<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Haslev</td></tr><tr><td><b>Forkortelse</b></td><td>Hz</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-HZ-2_Ovk-Hz-159</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10469764</td></tr><tr><td><b>Tavlenummer</b></td><td>042.075.G</td></tr><tr><td><b>Forsikring (A)</b></td><td>25</td></tr><tr><td><b>Målernummer</b></td><td>536184</td></tr><tr><td><b>Aftagernummer</b></td><td>74001540806</td></tr><tr><td><b>GPS Nord</b></td><td>55.328518010</td></tr><tr><td><b>GPS Øst</b></td><td>11.958163980</td></tr><tr><td><b>Kilometrering</b></td><td>74.569</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
+<tr><td><b>TIB</b></td><td>4</td></tr><tr><td><b>Navn</b></td><td>Haslev</td></tr><tr><td><b>Forkortelse</b></td><td>Hz</td></tr><tr><td><b>Uddybende placering</b></td><td>LX-HZ-2_Ovk-Hz-159</td></tr><tr><td><b>Bygningsnummer</b></td><td></td></tr><tr><td><b>Equipment</b></td><td>10469764</td></tr><tr><td><b>Tavlenummer</b></td><td>042.075.G</td></tr><tr><td><b>Forsikring (A)</b></td><td>25</td></tr><tr><td><b>Målernummer</b></td><td>536184</td></tr><tr><td><b>Aftagernummer</b></td><td>74001540806</td></tr><tr><td><b>GPS Nord</b></td><td> 55.328760000</td></tr><tr><td><b>GPS Øst</b></td><td> 11.958504000</td></tr><tr><td><b>Kilometrering</b></td><td>74.569</td></tr><tr><td><b>Sikringsstørrelse</b></td><td>≤63A</td></tr><tr><td><b>Jernbanesikkerhed</b></td><td></td></tr><tr><td><b>Indendørs/udendørs</b></td><td>Udendørs</td></tr><tr><td><b>Tavlefunktion</b></td><td>Måler</td></tr><tr><td><b>Noter</b></td><td></td></tr>
 </table>
 ]]>
 </description>
   <Point>
-    <coordinates>11.958163980,55.328518010,0</coordinates>
+    <coordinates> 11.958504000, 55.328760000,0</coordinates>
   </Point>
 </Placemark>
 
